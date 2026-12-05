@@ -9,7 +9,7 @@ jobs:
     # `ubuntu-latest` once @playwright/test is on a release that supports it.
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with: { node-version-file: '.nvmrc', cache: pnpm }
